@@ -813,7 +813,7 @@ Open Add-ons in this window: each one adds widgets of its own to the taskbar, an
 That's it = 介绍完毕
 Something missing or broken? Right-click the widget, then Help > Send feedback. You can open this tour again with Quick tour. = 如果发现功能缺失或遇到问题，请右键点击小组件，选择“帮助 > 发送反馈”。你随时可以通过“快速引导”再次查看本说明。
 Advanced = 高级
-Components = 组件
+Components = 性能监控
 General = 常规
 Authors = 作者
 AI developer (Anthropic) = AI 开发者（Anthropic）
